@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Security
+
+- Password reset refuses a `secret` holding a Redis wildcard; `*` could reset another account's password. @vhidvz
+
 ## [1.2.4] - 2026-12-18
 
 ### Fixed
